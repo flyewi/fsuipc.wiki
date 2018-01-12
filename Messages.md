@@ -2,8 +2,9 @@
 Message to ADD an Offset to FSUIPCServer
 
 **Example Message**
-`   { "taskname": "ADDOFFSET", 
-      "OffsetMessage": { 
+
+`{ "taskname": "ADDOFFSET", 
+            "OffsetMessage": { 
             "panel": "lightspanel", 
             "offsetname": "LTS_TaxiSw", 
             "offset": 0x64FA, 
